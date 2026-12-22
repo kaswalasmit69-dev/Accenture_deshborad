@@ -31,6 +31,8 @@ A heartfelt thank you to **Girish Sir** for your invaluable guidance, continuous
 ---
 
 ## 📌 Project Overview
+## video link
+https://1drv.ms/v/c/068b5327b132adff/IQAVW4Jcw4BXR521S_ztIr6oAYVS9_LUcKe4TWbXIS6aYHM?e=PNeGtL
 
 Welcome to the **Accenture India – HR & Workforce Analytics Dashboard** — a 5-page interactive Business Intelligence solution built in **Power BI**.
 
